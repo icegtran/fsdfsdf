@@ -1,0 +1,191 @@
+[
+    {
+        "player_id": 1630173,
+        "player_name": "Precious Achiuwa",
+        "games_stats": [
+            {
+                "Game Date": "FEB 03, 2024",
+                "Matchup": "NYK vs. LAL",
+                "Points": 10,
+                "Rebounds": 8,
+                "Assists": 0,
+                "3PM": 0
+            },
+            {
+                "Game Date": "FEB 01, 2024",
+                "Matchup": "NYK vs. IND",
+                "Points": 12,
+                "Rebounds": 16,
+                "Assists": 0,
+                "3PM": 0
+            },
+            {
+                "Game Date": "JAN 30, 2024",
+                "Matchup": "NYK vs. UTA",
+                "Points": 18,
+                "Rebounds": 5,
+                "Assists": 1,
+                "3PM": 0
+            },
+            {
+                "Game Date": "JAN 29, 2024",
+                "Matchup": "NYK @ CHA",
+                "Points": 9,
+                "Rebounds": 5,
+                "Assists": 0,
+                "3PM": 1
+            },
+            {
+                "Game Date": "JAN 27, 2024",
+                "Matchup": "NYK vs. MIA",
+                "Points": 4,
+                "Rebounds": 10,
+                "Assists": 1,
+                "3PM": 0
+            }
+        ]
+    },
+    {
+        "player_id": 203500,
+        "player_name": "Steven Adams",
+        "games_stats": []
+    },
+    {
+        "player_id": 1628389,
+        "player_name": "Bam Adebayo",
+        "games_stats": [
+            {
+                "Game Date": "FEB 04, 2024",
+                "Matchup": "MIA vs. LAC",
+                "Points": 14,
+                "Rebounds": 13,
+                "Assists": 3,
+                "3PM": 0
+            },
+            {
+                "Game Date": "FEB 02, 2024",
+                "Matchup": "MIA @ WAS",
+                "Points": 20,
+                "Rebounds": 14,
+                "Assists": 1,
+                "3PM": 0
+            },
+            {
+                "Game Date": "JAN 31, 2024",
+                "Matchup": "MIA vs. SAC",
+                "Points": 16,
+                "Rebounds": 11,
+                "Assists": 4,
+                "3PM": 0
+            },
+            {
+                "Game Date": "JAN 29, 2024",
+                "Matchup": "MIA vs. PHX",
+                "Points": 8,
+                "Rebounds": 11,
+                "Assists": 5,
+                "3PM": 0
+            },
+            {
+                "Game Date": "JAN 27, 2024",
+                "Matchup": "MIA @ NYK",
+                "Points": 12,
+                "Rebounds": 13,
+                "Assists": 1,
+                "3PM": 0
+            }
+        ]
+    },
+    {
+        "player_id": 1630534,
+        "player_name": "Ochai Agbaji",
+        "games_stats": [
+            {
+                "Game Date": "FEB 04, 2024",
+                "Matchup": "UTA vs. MIL",
+                "Points": 3,
+                "Rebounds": 1,
+                "Assists": 1,
+                "3PM": 1
+            },
+            {
+                "Game Date": "FEB 01, 2024",
+                "Matchup": "UTA vs. PHI",
+                "Points": 0,
+                "Rebounds": 1,
+                "Assists": 1,
+                "3PM": 0
+            },
+            {
+                "Game Date": "JAN 30, 2024",
+                "Matchup": "UTA @ NYK",
+                "Points": 3,
+                "Rebounds": 1,
+                "Assists": 0,
+                "3PM": 1
+            },
+            {
+                "Game Date": "JAN 29, 2024",
+                "Matchup": "UTA @ BKN",
+                "Points": 4,
+                "Rebounds": 3,
+                "Assists": 2,
+                "3PM": 0
+            },
+            {
+                "Game Date": "JAN 27, 2024",
+                "Matchup": "UTA @ CHA",
+                "Points": 5,
+                "Rebounds": 2,
+                "Assists": 2,
+                "3PM": 1
+            }
+        ]
+    },
+    {
+        "player_id": 1630583,
+        "player_name": "Santi Aldama",
+        "games_stats": [
+            {
+                "Game Date": "FEB 02, 2024",
+                "Matchup": "MEM vs. GSW",
+                "Points": 2,
+                "Rebounds": 5,
+                "Assists": 2,
+                "3PM": 0
+            },
+            {
+                "Game Date": "FEB 01, 2024",
+                "Matchup": "MEM vs. CLE",
+                "Points": 18,
+                "Rebounds": 9,
+                "Assists": 3,
+                "3PM": 4
+            },
+            {
+                "Game Date": "JAN 29, 2024",
+                "Matchup": "MEM vs. SAC",
+                "Points": 16,
+                "Rebounds": 7,
+                "Assists": 2,
+                "3PM": 5
+            },
+            {
+                "Game Date": "JAN 28, 2024",
+                "Matchup": "MEM @ IND",
+                "Points": 10,
+                "Rebounds": 6,
+                "Assists": 1,
+                "3PM": 2
+            },
+            {
+                "Game Date": "JAN 26, 2024",
+                "Matchup": "MEM vs. ORL",
+                "Points": 14,
+                "Rebounds": 7,
+                "Assists": 5,
+                "3PM": 2
+            }
+        ]
+    }
+]
